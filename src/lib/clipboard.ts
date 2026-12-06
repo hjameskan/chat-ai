@@ -1,0 +1,9 @@
+/** Copies text exactly as given (whitespace and line breaks kept). */
+export async function copyText(text: string): Promise<boolean> {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    return false;
+  }
+}
